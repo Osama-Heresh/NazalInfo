@@ -4,6 +4,7 @@
  */
 
 import React, { useState } from 'react';
+import nzalCoinImg from '../assets/images/nzal_coin_official_1784020567824.jpg';
 
 export default function NzalCoin({ className = "w-64 h-64" }: { className?: string }) {
   const [rotate, setRotate] = useState({ x: 0, y: 0 });
@@ -97,68 +98,22 @@ export default function NzalCoin({ className = "w-64 h-64" }: { className?: stri
               <circle cx="170" cy="100" r="2" fill="currentColor" />
             </svg>
 
-            {/* Coin Face: Gold core with bevel and metallic shine */}
+            {/* Coin Face: Render the official gold coin image directly with realistic 3D depth */}
             <div 
-              className="w-full h-full rounded-full flex flex-col items-center justify-center relative border border-gold-premium/40"
+              className="w-full h-full rounded-full overflow-hidden relative border border-gold-premium/40 bg-luxury-black flex items-center justify-center shadow-inner"
               style={{
-                background: 'radial-gradient(circle, #251d09 0%, #0d0b04 65%, #050505 100%)',
+                transform: 'translateZ(30px)',
               }}
             >
-              {/* Outer dotted track */}
-              <div className="absolute inset-2 rounded-full border border-dashed border-gold-premium/30" />
-
-              {/* Rope Pattern Ring */}
-              <div className="absolute inset-1 rounded-full border border-double border-gold-premium/15" />
-
-              {/* Text NZAL - Bold, uppercase display typography */}
-              <div 
-                className="font-display font-black text-4xl tracking-widest text-center mt-3 drop-shadow-[0_4px_10px_rgba(212,175,55,0.4)] select-none select-none"
-                style={{
-                  background: 'linear-gradient(185deg, #FFF 10%, #F5EDCB 45%, #D4AF37 80%, #AA7C11 100%)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  transform: 'translateZ(30px)',
-                }}
-              >
-                NZAL
-              </div>
-
-              {/* Inner Circle Border */}
-              <div className="w-[110px] h-[1px] bg-gradient-to-r from-transparent via-gold-premium/60 to-transparent my-1" />
-
-              {/* Majestic Eagle Icon (spread wings, looking left, highly detailed vector shape) */}
-              <div 
-                className="w-24 h-20 flex items-center justify-center text-gold-premium filter drop-shadow-[0_2px_8px_rgba(212,175,55,0.3)]"
-                style={{ transform: 'translateZ(20px)' }}
-              >
-                <svg viewBox="0 0 100 80" className="w-full h-full" fill="currentColor">
-                  {/* Eagle head and crown */}
-                  <path d="M 50 25 C 49 22, 47 21, 46 22 L 44 24 C 43 25, 41 24, 42 22 C 43 20, 46 17, 49 17 C 51 17, 53 19, 52 22 L 51 24 Z" />
-                  {/* Beak looking left */}
-                  <path d="M 45 22 L 40 24 L 43 26 Z" />
-                  {/* Majestic Outstretched Wings - Left side feather groups */}
-                  <path d="M 48 27 C 40 27, 28 20, 10 24 C 5 25, 2 28, 4 30 C 15 32, 28 32, 38 31 C 28 34, 18 35, 6 36 C 4 36, 3 39, 5 40 C 16 42, 27 41, 37 38 C 24 43, 14 46, 8 49 C 6 50, 7 53, 9 53 C 18 52, 29 48, 38 43 C 28 49, 20 54, 14 59 C 13 60, 14 62, 16 62 C 24 59, 33 52, 42 45 Z" />
-                  {/* Majestic Outstretched Wings - Right side feather groups */}
-                  <path d="M 52 27 C 60 27, 72 20, 90 24 C 95 25, 98 28, 96 30 C 85 32, 72 32, 62 31 C 72 34, 82 34, 94 36 C 96 36, 97 39, 95 40 C 84 42, 73 41, 63 38 C 76 43, 86 46, 92 49 C 94 50, 93 53, 91 53 C 82 52, 71 48, 62 43 C 72 49, 80 54, 86 59 C 87 60, 86 62, 84 62 C 76 59, 67 52, 58 45 Z" />
-                  {/* Eagle body core */}
-                  <path d="M 48 27 L 52 27 L 55 42 L 45 42 Z" />
-                  {/* Tail Feathers */}
-                  <path d="M 45 42 C 45 42, 40 55, 38 65 C 38 67, 41 68, 43 66 C 45 64, 48 58, 50 54 C 52 58, 55 64, 57 66 C 59 68, 62 67, 62 65 C 60 55, 55 42, 55 42 Z" />
-                  {/* Claws gripping */}
-                  <path d="M 44 43 C 44 45, 46 47, 46 45 Z" />
-                  {/* Circuit branches connecting to eagle */}
-                  <circle cx="50" cy="55" r="1.5" fill="#D4AF37" />
-                  <path d="M 50 55 L 50 64" stroke="#D4AF37" strokeWidth="0.75" />
-                </svg>
-              </div>
-
-              {/* Micro text on bottom rim */}
-              <div 
-                className="font-mono text-[7px] tracking-[0.2em] text-gold-premium/45 mb-2 select-none"
-                style={{ transform: 'translateZ(15px)' }}
-              >
-                SECURE UTILITY PROTOCOL
-              </div>
+              <img 
+                src={nzalCoinImg}
+                alt="NZAL Official Coin"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover rounded-full scale-[1.05]"
+              />
+              
+              {/* Overlay reflections for a physical metallic luster */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent pointer-events-none rounded-full" />
             </div>
           </div>
         </div>

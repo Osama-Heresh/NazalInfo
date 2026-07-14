@@ -12,6 +12,7 @@ import TokenCard from './components/TokenCard';
 import ProductCard from './components/ProductCard';
 import EcosystemFlow from './components/EcosystemFlow';
 import RoadmapTimeline from './components/RoadmapTimeline';
+import nzalCoinImg from './assets/images/nzal_coin_official_1784020567824.jpg';
 
 import {
   Menu,
@@ -152,8 +153,13 @@ export default function App() {
           
           {/* Logo Brand with Mini Coin Design */}
           <a href="#hero" className="flex items-center gap-3 group" id="navbar-logo-link">
-            <div className="w-9 h-9 rounded-full bg-gradient-to-br from-gold-premium to-gold-dark flex items-center justify-center border border-gold-premium/40 shadow-md group-hover:scale-105 transition-transform duration-300">
-              <span className="font-display font-black text-[9px] text-white tracking-widest">NZAL</span>
+            <div className="w-9 h-9 rounded-full overflow-hidden border border-gold-premium/40 shadow-md group-hover:scale-105 transition-transform duration-300 flex items-center justify-center bg-luxury-black">
+              <img 
+                src={nzalCoinImg} 
+                alt="NZAL Official Coin Logo" 
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover scale-[1.05]" 
+              />
             </div>
             <div className={`flex flex-col ${isAr ? 'text-right' : 'text-left'}`}>
               <span className="font-display font-bold text-white text-base tracking-widest leading-none group-hover:text-gold-premium transition-colors">
@@ -543,8 +549,13 @@ export default function App() {
                 <div className="absolute inset-20 rounded-full border border-double border-gold-premium/10 animate-[spin_30s_linear_infinite_reverse]" />
 
                 {/* Central logo */}
-                <div className="w-20 h-20 rounded-full bg-luxury-black border-2 border-gold-premium flex items-center justify-center z-15 shadow-2xl shadow-gold-premium/20">
-                  <span className="font-display font-black text-xs text-white tracking-widest">NZAL</span>
+                <div className="w-20 h-20 rounded-full overflow-hidden bg-luxury-black border-2 border-gold-premium flex items-center justify-center z-15 shadow-2xl shadow-gold-premium/20">
+                  <img 
+                    src={nzalCoinImg} 
+                    alt="NZAL Official Coin" 
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover scale-[1.05]" 
+                  />
                 </div>
 
                 {/* Outer Hub Node 1 - Healthcare */}
@@ -760,8 +771,13 @@ export default function App() {
             {/* Logo description */}
             <div className="md:col-span-5 space-y-4">
               <div className={`flex items-center gap-3 ${isAr ? 'justify-start flex-row-reverse' : 'justify-start'}`}>
-                <div className="w-8 h-8 rounded-sm bg-gradient-to-br from-gold-premium to-gold-dark flex items-center justify-center border border-gold-premium/40">
-                  <span className="font-display font-black text-[8px] text-white tracking-widest">NZAL</span>
+                <div className="w-8 h-8 rounded-full overflow-hidden border border-gold-premium/40 flex items-center justify-center bg-luxury-black">
+                  <img 
+                    src={nzalCoinImg} 
+                    alt="NZAL Logo" 
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover scale-[1.05]" 
+                  />
                 </div>
                 <span className="font-display font-bold text-white text-lg tracking-widest uppercase">
                   {isAr ? "عملة نزال" : "NAZZAL TOKEN"}
@@ -940,7 +956,13 @@ export default function App() {
                   <div className="text-2xl text-gold-premium font-mono font-bold">
                     {calculatedNzal.toLocaleString(undefined, { maximumFractionDigits: 4 })}
                   </div>
-                  <div className="flex items-center gap-2 px-3 py-1.5 rounded-sm bg-gold-premium/10 border border-gold-premium/20 text-gold-premium font-mono text-sm font-semibold">
+                  <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-gold-premium/10 border border-gold-premium/20 text-gold-premium font-mono text-sm font-semibold">
+                    <img 
+                      src={nzalCoinImg} 
+                      alt="NZAL Coin" 
+                      referrerPolicy="no-referrer"
+                      className="w-4 h-4 rounded-full overflow-hidden object-cover scale-[1.05]" 
+                    />
                     <span>NZAL</span>
                   </div>
                 </div>
