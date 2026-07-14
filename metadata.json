@@ -1,0 +1,6 @@
+{
+  "name": "Nazzal Token",
+  "description": "The official utility token powering a growing ecosystem of AI, Healthcare and Business Software solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
